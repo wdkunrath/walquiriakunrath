@@ -12,12 +12,13 @@
     "ng": "ng",
     "start": "ng serve",
     "start-mock": "ng serve --configuration=mock",
-    "build": "ng build --configuration=mock",
+    "build": "ng build --configuration=production",
     "watch": "ng build --watch --configuration mock",
     "test": "ng test",
     "lint": "eslint --fix src/**/*.{ts,js}",
     "formatter": "prettier --write --loglevel error src/**/*.{html,ts,js,scss,css}",
-    "e2e": "ng e2e"
+    "e2e": "ng e2e",
+    "build:mock": "ng build --configuration=mock"
   },
   "keywords": [
     "cadastro formacao",
